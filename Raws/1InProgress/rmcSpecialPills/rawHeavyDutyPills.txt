@@ -1,0 +1,102 @@
+This is an Altair Jenkins raw document, please dont disseminate this within the medbay! It's meant for testing and experimentation purposes, and its contents may not be effective or could even be directly harmful in practice!
+
+Heavy duty pills are less efficient to produce but are more potent than standard 15u (7.5u + 7.5u) mixes
+
+Basic: Bicaridine or Kelotane, each with an OD of 30 and available from the chemvend
+Advanced: Meralyne or Dermaline, each with an OD of 15 and must be manually produced
+
+Goal:
+15u basic and 7.5u advanced to create a potent pill mix when production speed and efficiency is not an immediate demand. Potent pills must be made in one bottle batches due to the amount of chems being inserted into each pill bottle.
+
+Calculations:
+15u basic * 16 pills = 240u
+7.5u advanced * 16 pills = 120u
+120u advanced / 3 = 40u each ingredient
+240u basic + 120u advanced = 360u, leaving 140u for trico
+140u / 2 = 70u, thus one inap one dylo bottle each set to 35u increments
+Two increments of each bottle into the jug creates our 140u trico
+
+Thus:
+
+HEAVY DUTY MBT:
+280u bic + 40u carbon + 40u water = 120u mera & 240u bic
+35ux2 inap + 35ux2 dylo = 140u trico
+140u trico + 280u bic + 120u mera --> 16 pills per one bottle, 15u bic & 7.5u mera & 8.75u trico
+
+HEAVY DUTY KDT:
+280u kelo + 40u oxygen + 40u phosphorus = 120u derma & 240u kelo
+35ux2 inap + 35ux2 dylo = 140u trico
+140u trico + 280u bic + 120u mera --> 16 pills per one bottle, 15u kelo & 7.5u derma & 8.75u trico
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+This is an Altair Jenkins raw document, please dont disseminate this within the medbay! It's meant for testing and experimentation purposes, and its contents may not be effective or could even be directly harmful in practice!

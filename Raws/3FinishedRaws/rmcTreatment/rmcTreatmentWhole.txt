@@ -1,0 +1,207 @@
+ [color=Blue][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+        [color=Blue][head=1][bold]Altair Jenkins' Treatment[/bold][/head][/color]
+
+               [color=Blue][head=1][bold]Fundamentals Guide![/bold][/head][/color]
+[italic]With special thanks to Aaapio Flintlock for their wonderful patience, expertise and tutoring![/italic]
+
+Treatment is a vast and nuanced subject, with there often being multiple ways to treat a specific patient in a specific circumstance.
+
+As such, this document is technically the Part 1 of 2, and will explain the fundamentals of treatment before common practice and tricks are discussed in the second part.
+
+Although this document is not intended to be your sole teacher, it is thorough enough to serve such a purpose.
+
+If you're a new nurse and would like examples/hands on experience that better demonstrates what is described in this document, ask a doctor for assistance or see the Nurses Guide To Treatment (Completion Pending).
+
+
+ [color=Green][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+                             [color=Green][head=2][bold]- Document Layout -[/bold][/head][/color]
+
+Section 1 - [color=Teal]Diagnosis[/color]: Explains how to acquire and understand information relating to the [color=Green]health[/color] of a patient.
+
+Section 2 - [color=Brown]Topicals[/color]: Explains the acquisition, characteristics, use case and effect of the various [color=Brown]topicals[/color] at your disposal.
+
+Section 3 - [color=Crimson]Medicines[/color]: Explains the various mainstream/common practice [color=Crimson]chemicals[/color] and their effects.
+- Section 3 is taken from Zachary Randolf's "Chemistry Cheat Sheet" Purple Edition. Full credit to them!
+
+
+
+[color=Teal][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+            [color=Teal][head=1]- Section 1 - Diagnosis -[/head][/color]
+
+Included within your essential medical equipment you got from your prep area is a [color=ForestGreen]Health Analyzer[/color], often called a [color=ForestGreen]scanner[/color]. This tool is of utmost importance to any medical personnel.
+
+Upon touching a patient, live or dead, the [color=ForestGreen]scanner[/color] will display a full suite of vital information including their name, health, damage, [color=Crimson]blood level[/color] and any [color=Crimson]chemicals[/color] present.
+
+Additional information such as a Holocard, body temperature, pulse and medical advice/recommendations are present, but these are of little to no importance.
+
+Although the [color=ForestGreen]scanner's[/color] recommendations are not invalid, by the end of this document you should be able to completely ignore that part of the scanner. All the rest is functionally useless but will be explained nonetheless at the end of this section.
+
+Try it now by tapping it on yourself, and you'll notice three major fields:
+
+
+[color=Green][head=3]General Health:[/head][/color]
+Shown at the top as a [color=Green]long green bar[/color] with a numerical percentage, this details the state of the patient as a whole.
+
+[color=Green]100%[/color] to [color=Tomato]0%[/color] is [color=Green]conscious[/color], [color=Tomato]0%[/color] to [color=Red]-150%[/color] is [color=Brown]crit[/color] and [color=Red]-150%[/color] and below is [color=Red]dead.[/color]
+
+Good for a quick glance, but in practicality is just a way of determining how much treatment a dead patient needs; Simply using a medvisor is enough for evaluating [color=Brown]crit[/color] or [color=Green]live[/color] patients.
+
+
+[color=FireBrick][head=3]Damage Type:[/head][/color]
+There are four indicators below the [color=Green]General Health[/color] indicator labeled [color=Red]Brute[/color], [color=Orange]Burn[/color], [color=Lime]Poison[/color] and [color=Blue]Oxygen[/color], in that order, alongside a number beside each that details the specific damage of the patient and its intensity.
+
+You will also see another, different indicator just below it labeled [color=Crimson]Blood Level[/color]. [bold]DO NOT FORGET ABOUT THIS INDICATOR!![/bold]
+
+[color=Crimson]Blood level[/color] is incredibly easy to miss, but still an important metric to keep track of as it can cause its own set of issues if left untreated.
+
+These indicators are your bread and butter, and will be your primary method of diagnosing what ails a patient and what tools are best for treatment.
+
+Damage indicators with [color=Silver]{curly brackets}[/color] around them mean that damage type can be treated with [color=OrangeRed]Advanced topicals[/color] ([color=Red]Brute[/color] and [color=DarkOrange]Burn[/color] Kits).
+
+A fifth, hidden damage type shown as [color=Red][bold]Clone damage[/bold][/color] also exists, but if you see that in a patient then call the CMO (or a doctor if one is not present) and MP to assist you immediately.
+Although not guaranteed, chances are high that patient has eaten an organ of a sentient being which is a [bold][color=DarkRed]Crime Against Interstellar Life.[/color][/bold] This is incredibly rare however, and is not something to be concerned about, only aware of.
+
+
+[color=IndianRed][head=3]Chemical Contents:[/head][/color]
+In the middle of the scanner's screen is the [color=IndianRed]Chemical Contents[/color] section, detailing all [color=Crimson]chemicals[/color] and their dosages present in the patient.
+
+This is incredibly vital for avoiding an [color=Red][bold]Overdose (OD)[/bold][/color], and can be helpful in determining whether a patient needs additional chems to be completely healed.
+
+[color=MediumTurquoise][italic]Out Of Character Note: be aware that [bolditalic]Scanners only update while in your active hand.[/bolditalic] Always keep this in mind.[/italic][/color]
+
+Holocards: A very minor feature of the scanner allowing you to manually mark a patient as one of various states, including [color=Red]Permenantly Dead[/color], in [color=Brown]Critical Conditon[/color], and [color=DarkViolet]Infected[/color].
+All this information is often easily and readily available through means such as: Observing the patient. Using your eyes. Employing native ocular func- you get the idea hehe.
+
+
+ [color=Brown][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+                [color=Brown][head=1]- Section 2 - Topicals -[/head][/color]
+
+[color=Brown]Topicals[/color] are physical, non-[color=Crimson]chemicals[/color] treatment aids that can treat limited amounts of damage without any risk of [color=Red]OD[/color].
+
+[color=Brown]Topicals[/color] of any kind (with the exception of [color=LimeGreen]Defibs[/color]) can only treat their damage type by a limited amount, with the criteria for this amount being different for each [color=Brown]topical[/color] class.
+
+This section covers [color=Coral]Basic[/color], [color=DarkOrange]Advanced[/color] and [color=LightSeaGreen]Special Topicals[/color] as well as [color=LimeGreen]Defibrillators[/color] and [color=Tomato]Blood Bags[/color].
+
+
+[color=Coral][head=3]Basic Topicals:[/head][/color]
+
+[bold]Synopsis[/bold]: [color=Coral]Basic topicals[/color] are simple medical items meant for use by non-medical personnel.
+
+[bold]Examples[/bold]: [color=Coral]Basic topicals[/color] include bandages which treats [color=Red]brute[/color] damage and stops bleeding, and ointment which treats [color=Orange]burn[/color] damage.
+
+[bold]Description[/bold]: [color=Coral]Basics[/color] may not be as efficient, effective or speedy as more advanced topicals, but their ease of use allows them to keep any marine in the fight long enough to seek more thorough treatment from HMs or trained personnel.
+
+[bold]Use By Medical Personnel[/bold]: As a medically-trained personnel, you should never be using [color=Coral]basics[/color] over other tools at your disposal.
+
+[bold]Use By Non-Medical Personnel[/bold]: [color=Coral]Basics[/color] can not only lighten the load on HMs by decreasing their workload, but can ensure non-serious injuries can be handled without needing to seek assistance from an HM.
+Stemming any [color=Crimson]bleeding[/color] can also ensure a minor injury does not evolve into a dangerous one.
+
+
+[head=3][color=DarkOrange]Advanced Topicals:[/color][/head]
+
+[bold]Synopsis[/bold]: [color=DarkOrange]Advanced topicals[/color] are semi-complicated medical equipment intended for medical personnel to treat large amounts of damage near-instantly.
+
+[bold]Examples[/bold]: [color=DarkOrange]Advanced topicals[/color] include [color=Red]Brute[/color] and [color=Orange]Burn[/color] Kits, the former treating [color=Red]brute[/color] damage and stemming any bleeding whilst the latter treats [color=Orange]burn[/color] damage.
+
+[bold]Description[/bold]: [color=DarkOrange]Advanced topicals[/color] treat a hefty amount of damage at once but are limited in both amount and use. They are powerful, valuable and both finite yet abundant.
+
+[color=DarkOrange]Advanced topicals[/color] treat a flat amount of damage, but can only be used once per patient until the patient receives damage again.
+
+The [color=Silver]{curly brackets}[/color] surrounding a damage type on the scanner screen indicates whether the respective [color=DarkOrange]Advanced topical[/color] for that damage type is usable.
+
+[bold]Use By Medical Personnel[/bold]: [color=DarkOrange]Advanced topicals[/color] are not by any means strict in their use cases, but they're characteristics must be understood to avoid unnecessary waste/misuse.
+
+They shine most in high stress, high casualty scenarios where multiple patients need simultaneous treatment thanks to their efficient (speedy) and effective (potent) treatment capabilities.
+
+However they also thrive when treating heavily injured patients, primarily those that are deceased.
+
+[color=DarkOrange]Advanced topicals[/color] can greatly assist revival efforts by decreasing how much damage must be treated by [color=LimeGreen]defibs[/color] and consequently how many [color=LimeGreen]defib[/color] charges are consumed. Kits are smaller and more plentiful than [color=LimeGreen]defibs[/color], after all.
+
+[bold]Use By Non-Medical Personnel[/bold]: Although the process is considerably slower, [color=DarkOrange]Advanced topicals[/color] can be used by untrained personnel.
+This is typically inadvisable due to the [color=Brown]topicals[/color] physical size, treatment speed and often (but not always) outright redundancy thanks to proximity to an HM.
+
+
+[color=LightSeaGreen][head=3]Special Topicals:[/head][/color]
+
+[bold]Synopsis[/bold]: [color=LightSeaGreen]Special topicals[/color] are complex, inexhaustible surgical equipment intended for consistent, frequent treatment when time is not an immediate concern.
+
+[bold]Examples[/bold]: [color=LightSeaGreen]Special topicals[/color] include the [color=Green]Surgical Line[/color] for treating [color=Red]brute[/color] damage and [color=Crimson]bleeding[/color], and [color=DarkOrange]Synth Graft[/color] for treating [color=Orange]burn[/color] damage.
+
+[bold]Description[/bold]: [color=LightSeaGreen]Special topicals[/color] provide HMs with a reliable tool that never needs replenishment. Although not as speedy or potent in their treatment as [color=DarkOrange]Advanced topicals[/color], they ensure HMs are never devoid of treatment options.
+
+[color=LightSeaGreen]Special topicals[/color] can treat up to half the damage of that [color=Brown]topicals[/color] damage type.
+
+[bold]Use By Medical Personnel[/bold]: [color=LightSeaGreen]Special topicals[/color] should be used when neither patient nor care provider is at immediate risk of further damage or harm.
+[color=LightSeaGreen]Special topicals[/color] can continue being used even when [color=DarkOrange]Advanced topicals[/color] have been used to their fullest extent, though they cannot treat a patient indefinitely either.
+
+If [color=DarkOrange]Advanced topicals[/color] are your panic button, [color=LightSeaGreen]Special topicals[/color] are your reliable workhorse.
+
+[bold]Use by Non-Medical Personnel[/bold]: None. [color=LightSeaGreen]Special topicals[/color] are too complex for any untrained personnel to make use of.
+
+
+[color=LimeGreen][head=3]Defibrillators:[/head][/color]
+
+[bold]Synopsis[/bold]: [color=LimeGreen]Defibrillators[/color] are a finite yet powerful tool that can be used indefinitely on deceased individuals to bring them closer to life until eventual resuscitation.
+
+[bold]Description[/bold]: [color=LimeGreen]Defibrillators[/color] are the only way to revive the deceased, and will treat all damage types (excluding [color=Crimson]Blood Level[/color]) by a certain amount when used. They are not limited by use, only amount/charge.
+
+Because [color=Crimson]chemicals[/color] cannot process within/treat the dead and [color=Brown]topicals[/color] have a limited number of uses per patient, UNMC standard-issue [color=LimeGreen]defibrillators[/color] are capable of treating [bold]all damage[/bold] save [color=Crimson]Blood Level[/color] while the patient is deceased after all other means of treatment ([color=Brown]topicals[/color]) have been exhausted.
+
+In the context of the damage shown on a scanner, dead patients will have their [color=Red]brute[/color], [color=Orange]burn[/color] and [color=Lime]poison[/color] each reduced by 12 points per [color=LimeGreen]defib[/color] attempt and any [color=Blue]oxygen[/color] damage completely treated (technically reduced by 400 points, but that is almost always more than enough).
+
+If a patient is [color=LimeGreen]defibrillated[/color] with any amount of a chemical known as [color=SandyBrown]Epinepherine[/color] present in their body, a small amount of that [color=SandyBrown]epi[/color] will be used/removed and the [color=LimeGreen]defib[/color] will now treat an additional 20 points of each damage type.
+
+Much like [color=LightSeaGreen]Special topicals[/color], only trained medical personnel can use [color=LimeGreen]defibrillators[/color]. However, anyone can perform CPR on a deceased patient to stave off braindeath.
+
+
+[color=Tomato][head=3]Blood Bags:[/head][/color]
+Although an incredibly redundant and minor [color=Brown]topical[/color], I would be remiss not to mention it.
+
+[color=Tomato][bold]Blood bags[/bold][/color] are a slow, inefficient way of raising the [color=Crimson]blood level[/color] of a patient. Only trained personnel can hook an IV line up to a patient, at which point they and the patient must remain still or the doctor attach the bag to an IV stand lest the line be ripped out.
+
+Marginally useful in a pinch and when critically low on supplies, but is entirely outclassed by [color=Purple]FNI+[/color] pills which more often than not completely treat a patients blood-related injuries, including [color=Crimson]blood level[/color].
+
+
+[italic]As taken from Zachary Randolf's Chemistry Cheat Sheet, Purple Edition. Full credit to them![/italic]
+[color=Purple]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
+                  [head=2]- Introduction to Medicines -[/head]
+Medicines come in the forms of pill packets, pill bottles, and liquids. Liquids are the fastest way to administer medicine as [bold]Hyposprays[/bold] or [bold]Autoinjectors[/bold] (from either a vendor, or a Pressurized Reagent Pouch) inject [bold]into the bloodstream, and start healing immediately.[/bold]
+
+[bold]Always inject medicine as shown above when given the option. Oral medicine such as pills or drinking from beakers is slow, requires you and your patient to stand still, and has a delay[/bold] before the patient's body starts processing it.
+
+- [italic]Medicines are usually [bold]colour coded[/bold] by what damage type they heal
+- When a patient has the [bold]overdose (OD)[/bold] amount or more in their bloodstream, they take damage of a different type, usually accumulating Toxin damage.
+- Italicized medicines are most important / useful / strong
+
+- [bold]"Basic"[/bold] means we have a nearly infinite supply but it's weaker:
+  > heals 0.5 damage/second (except Dylovene: 1/s)
+- [bold]"Advanced"[/bold] means we create it in the chemistry lab
+  > heals 0.75/s (except Arithrazine: 0.5/s)
+
+- If you give a patient both the Basic and Advanced medicines of the same type, they work together
+  > heals 1.25/s[/italic] (except Toxin type: 1.5/s)
+
+[color=#cb0000][head=3]Brute Healing:[/head][/color]
+[bold]Bicaridine:[/bold] Basic: OD 30u
+[bolditalic]Meralyne:[/bolditalic] Advanced: OD 15u
+
+[color=#f39f27][head=3]Burn Healing:[/head][/color]
+[bold]Kelotane:[/bold] Basic: OD 30u
+[bolditalic]Dermaline:[/bolditalic] Advanced: OD 15u
+
+[color=#9fed58][head=3]Toxin Healing:[/head][/color]
+[bolditalic]Dylovene:[/bolditalic] Basic but strongest toxin medicine: OD 30u
+[bold]Arithrazine:[/bold] Advanced but weaker toxin medicine: OD 15u
+
+[color=#1b67a5][head=3]Oxygen / Blood loss Healing:[/head][/color]
+[bold]Dexalin:[/bold] Don't use this unless you don't have Dexalin Plus (Dex+)
+[bolditalic]Dex+:[/bolditalic] Heals ALL [color=Blue]Oxygen[/color] damage instantly with only 0.2u: OD 15u
+[bolditalic]Iron:[/bolditalic] Regens blood: OD 30u
+[bolditalic]Nutriment:[/bolditalic] Ground up food, regens blood and minor [color=Red]brute[/color] healing: Does not OD
+
+[color=#c96dbf][head=3]Other:[/head][/color]
+[bold]Inaprovaline:[/bold] Actually useless, don't use it. If it mixes with Dylo in your blood it can cause a Tric OD easily: OD 60u
+[bolditalic]Epinephrine:[/bolditalic] Causes defib to heal 20 extra Brute, Burn, and Toxin on charge: OD 10.5u
+[bold]Ethylredoxrazine:[/bold] Removes drunkness once ethanol is gone from blood: OD 30u
+[bolditalic]Imidazoline:[/bolditalic] Treats eye damage, 1u is enough: OD 30u
+[bold]Tricordrazine:[/bold] Heals Brute, Burn and Toxin at 0.25/s: OD 30u

@@ -1,0 +1,211 @@
+[color=Blue][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Blue][head=1][bold]Altair Jenkins' MedPrep Guide! [/bold][/head][/color]
+
+[color=Green][head=2][bold]Document Layout[/bold][/head][/color]
+Medprep is a rather simple process, so this document has two sections.
+
+[bolditalic]Section 1[/bolditalic] - Medical Preparation Explanation: An indepth, step-by-step guide explaining IN DETAIL what to do and why we include what we include in the medbelt. [bold]INTENDED FOR THOSE NEW TO THE MEDBAY, ALMAYER AND UNMC AS A WHOLE.[/bold]
+
+[bolditalic]Section 2[/bolditalic] - MedPrep List: A simple checklist of each item needed for one medbelt and where to find them.
+
+Section 2 is best if you need a quick refresh or reference, while Section 1 is best if you're learning or need a thorough walk through. If your a nurse, chances are thats you!
+
+
+
+[color=DarkCyan][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/bold][/color]
+[color=DarkCyan][head=2][bold]Section 1 - Medical Preparation Explanation:[/bold][/head][/color]
+
+Medical Preparation, or medprep for short, is the proces of making medical belts (medbelts) containing vital medical equipment for groundside troops to be included in the supply drops handled and sent by Requisitions.
+
+The contents of medbelts is not a set in stone standard, though the common practice is pretty common and is what'll be taught here!
+
+
+[color=Brown][italic]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/italic][/color]
+[color=Brown][head=3][bold]Phase 1 - Equipment[/bold][/head][/color]
+
+
+Firstly, make sure you have a crate of some kind. If you don't have one, ask req for 5 wood and make a wooden crate in the storage room (the room south of the chemistry lab with all the shelves, spare equipment and vending machines).
+
+If you do have a crate already, go ahead and bring it to said storage room. The crate will allow you to easily transport all 8 medbelts at the same time.
+
+Next, go ahead and grab those 8 medbelts from the medical vendor (The two vending machines in the middle of the room), the belts will be towards the bottom of the vendor's menu.
+
+Both vendors contain the exact same items but they have seperate storages, so if one is out of any needed items then simply grab the rest of that item from the other vendor.
+
+Put all the belts off to one side. You'll be filling each belt one at a time so you're current one should be placed right infront of you while completed ones should be on your *other* side, the one not occupied by unfilled belts.
+
+Grab each of the following items (in the specified amounts) from the medvendor and put them in the current belt:
+
+[bullet/]3 [color=Green]Brute Kits[/color] - Kits are powerful treatment methods but limited in uses. Even if it seems a bit excessive, three kits ensures that any medic will be able to fully replenish their supplies, not to mention they are plentiful in the medvendor.
+
+[bullet/]3 [color=Orange]Burn Kits[/color] - Same reason as above.
+
+[bullet/]2 [color=Silver]Bandages[/color] - Although medbelts are intended for Hospital Medics (aka comabt/field medics), ensuring non-medical troops have basic medical equipment can dramatically reduce an HMs workload and keep the squad in better shape.
+
+[bullet/]1 [color=LimeGreen]Defibulator[/color] - Similar to kits, these powerful tools are limited in their uses and are absolutely vital to HMs to a nearly unrivaled degree (nearly). Death is a foul fiend to our HMs and infantry alike, and this is our only weapon against it.
+
+[bullet/]1 [color=Blue]Stasis Bag[/color] - These prevent the burst (and subsequent permenant death) of our marines, but each HM only carries so many. 
+
+I can count on one hand the number of marines who've brought back the bag they got evacuated in. While not as frequently needed compared to kits or defibs, the second you don't include it is the second a marine bursts because their HM ran out of stasis bags.
+
+When everything's been inserted, set the now completed belt aside and start on the next unfilled belt. Rinse repeat until every belt has the items detailed above.
+
+
+[color=Orange][italic]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/italic][/color]
+[color=Orange][head=3][bold]Phase 2 - Pills[/bold][/head][/color]
+
+
+You may notice theres still multiple free spots left in the belt, this is because we still have two more stops to make before we can drop off the medprep at req!
+
+After every belt is done, put them all ontop of the open crate and close it. Now drag it out of the storage room and north, infront of the chemistry lab (but don't go inside the lab!)
+
+Here you're going to need eight of each major pill bottle from the fridge([color=Red]MB[/color], [color=Orange]KD[/color] and [color=Purple]FNI+[/color]). If there isn't enough, simply make more!
+
+When (and/or if) you've got enough of each pill, its the same process. Set the incomplete belts on one side, the "current belt" infront of you (or in hand) while you fill it and the completed belts on the other side.
+
+Ensure each belt has each of the following:
+
+[bullet/][color=Red]1 MB Pill Bottle[/color] - [color=Red]MeraBic[/color], commonly a red pill bottle and the standard treatment for brute damage groundside.
+
+[bullet/][color=Orange]1 KD Pill Bottle[/color] - [color=Orange]KeloDerma[/color], commonly an orange pill bottle and the standard treatment for burn damage groundside.
+
+[bullet/][color=Purple]1 FNI+ Pill Bottle[/color] - [color=DimGray]Ferite (Iron)[/color], [color=Brown]Nutriment[/color], [color=RosyBrown]Imidazoline[/color] and [color=Blue]Dexalin+[/color], usually a white, purple or blue pill bottle and the standard combination pill for airloss, bloodloss and eye damage treatment.
+
+While its rare to run out of [color=Purple]FNI+[/color], the second you don't include it is the second someone could be hurt or even killed from its absence.
+
+After every belt has one of each standard pill bottle, its time for the final component: [color=SandyBrown]Epinepherine[/color]!
+
+
+[color=SandyBrown][italic]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/italic][/color]
+[color=SandyBrown][head=3][bold]Phase 3 - Epinepherine:[/bold][/head][/color]
+
+
+Before you leave, grab a beaker (ideally large, but regular works too) from the Chem Vendor machine in the middle of the chemistry lab and keep it on you, we might be using it shortly.
+
+Go ahead and put all the belts onto the crate and close it again, then start heading east to the hall right outside your cryo/prep room (Where you woke up at the start of the operation. Don't be afraid to ask for directions!).
+
+There should be five machines/vendors in the middle of this hall. The medvendor on the edges is the exact same one you used in the storage room, alongside the blood vendors (which we don't use) and a new one, the Chem Dispenser (which we do use!) right in the center.
+
+[color=SandyBrown]Epinepherine[/color] is another crucial tool that bolsters defibulators, allowing them to treat even more damage per defibulation. However, the standard for making/storing [color=SandyBrown]epi[/color] in medprep is slightly... unorthodox.
+
+Typically [color=SandyBrown]epi[/color] is stored in its liquid form in some kind of container, usually a chemical bottle obtained from a medvendor.
+
+When you're at the hallway with the five machines, there might be a tank containing some [color=SandyBrown]paleish[/color] liquid. If so, good! You can go ahead and skip to down to the [bold][color=Red]RED TEXT[/color][/bold].
+
+Otherwise, you'll want to find an empty or water tank. If its a water tank, use the beaker to empty it out completely
+
+If your having trouble finding an empty tank, don't be afraid to ask for help! They're scattered pretty sporadically around the ship, but theres always some hidden away somewhere in a spot someone knows about.
+
+Bring the now-empty tank over to the chem dispenser (the central machine). This machine is the easiest (and quickest) way to get [color=SandyBrown]epi[/color] in bulk, as opposed to making it manually.
+
+Put the beaker into the chem dispenser and fill it completely with [color=SandyBrown]epinepherine[/color]. Then dump the entire beaker into the tank, rinse repeat until the entire tank is filled with [color=SandyBrown]epi[/color].
+
+[color=Red][bold]NOW,[/bold][/color] grab a total of eight bottles of any chemical from the medvendor. [color=Blue]Dexalin[/color] is the usual, but any of them works.
+
+Empty each of the bottles and fill them with [color=SandyBrown]epi[/color] from the tank.
+
+Put one bottle into each medbelt, and now you're done with medprep!
+
+If your worried or concerned that you missed something, heres a final count of everything that should be in your belt (and what it looks like):
+
+[bullet/]3 [color=Green]Brute Kits[/color] (Green Box)
+
+[bullet/]3 [color=Orange]Burn Kits[/color] (Orange Box)
+
+[bullet/]2 [color=Silver]Bandages[/color] (White Gauze/Wrap)
+
+[bullet/]1 [color=LimeGreen]Defib[/color] (Green and White Box)
+
+[bullet/]1 [color=Blue]Stasis Bag[/color] (Blue and White Folded Column/Rectangular Box)
+
+[bullet/]1 [color=SandyBrown]Epinepherine[/color] Container ([color=SandyBrown]Paleish[/color] container of some kind)
+
+[bullet/]1 [color=Red]MeraBic[/color] Pill Bottle (Labelled [color=Red]MB[/color], should be a Red Pill Bottle)
+
+[bullet/]1 [color=Orange]KeloDerma[/color] Pill Bottle (Labelled [color=Orange]KD[/color], should be an Orange or Yellow Pill Bottle)
+
+[bullet/]1 [color=Purple]FNI+[/color] Pill Bottle (Labelled [color=Purple]FNI or FNI+[/color], should be a White, Blue or Purple Pill Bottle)
+
+If you've checked off that everythings in one of the bags, chances are good all the rest are good. But if you really want, the extra seconds checking each bag is worth it compared to the cost of dropping an improper belt.
+
+After everythings checked and/or ready to go, slap them in the crate and bring them over to req!
+
+Req is on the eastern wing of the Almayer, simply take a main hall (north or south, doesn't matter) and keep walking east past brief.
+
+You'll come across another department with a couple of railings between it and the briefing room, and doors to the north and south. Simply knock on the door or windows and hollar that medprep is here!
+
+Req will take it from there and make sure the belts get properly delivered. Congratulations on a job well done!
+
+
+
+
+[color=Green][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/bold][/color]
+[color=Green][head=2][bold]Section 2 - MedPrep List:[/bold][/head][/color]
+
+In each medbelt should be the following items (order does not matter):
+
+[bullet/]3 [color=Green]Brute Kits[/color] - Obtained from the [color=DarkOliveGreen]MedVendors[/color]
+
+[bullet/]3 [color=Orange]Burn Kits[/color] - Obtained from the [color=DarkOliveGreen]MedVendors[/color]
+
+[bullet/]2 [color=Silver]Bandages[/color] - Obtained from the [color=DarkOliveGreen]MedVendors[/color]
+
+[bullet/]1 [color=LimeGreen]Defibulator[/color] - Obtained from [color=DarkOliveGreen]MedVendors[/color]
+
+[bullet/]1 [color=Blue]Stasis Bag[/color] - Obtained from [color=DarkOliveGreen]MedVendors[/color]
+
+[bullet/]1 [color=SandyBrown]Container of Epinepherine[/color] - See below for instructions on how to make [color=SandyBrown]Epi[/color] containers.
+
+[bullet/]1 [color=Red]MB[/color] pill bottle - Obtained from [color=DarkGray]Chemistry Fridge[/color]
+
+[bullet/]1 [color=Orange]KD[/color] Pill Bottle - Obtained from [color=DarkGray]Chemistry Fridge[/color]
+
+[bullet/]1 [color=Purple]FNI+[/color] Pill Bottle - Obtained from [color=DarkGray]Chemistry Fridge[/color]
+
+- [color=DarkOliveGreen]Medvendor[/color] = Obtained from the MedVendors in the storage room (south of chemistry lab) or in the hallway outside your cryobeds/prep room.
+- [color=DarkGray]Chemistry Fridge[/color] = Obtained from the chemistry lab, there should be at least eight in the fridge. If not, you'll need to make more.
+
+[color=SandyBrown]Epinepherine Containers:[/color] 
+Note that technically container type doesn't matter so long as it fits in the medbelt. The Standard is a chem bottle from a medvendor emptied of its original contents and filled with [color=SandyBrown]epi[/color] from a tank. Do not use smart canisters, they are scarce and you will be skinned alive by the medbay daemon.
+
+1. Grab a beaker (regular or large) from the chemistry lab and an empty or water tank. Empty the tank of its contents if any are present.
+
+2. Bring everything to the hallway outside the medbay cryobeds/prep area and put the tank off to the side/by the wall infront of the chem vendor.
+
+3. Fill your beaker with [color=SandyBrown]Epinepherine[/color] from the chem vendor, then deposit it into the tank. Rinse repeat until the entire tank is full.
+
+4. Grab 8 chemical bottles (contents don't matter) from the medvendor and empty them.
+
+5. Fill them all with [color=SandyBrown]epi[/color] from the tank and put one into each medbelt.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hello! What're you doing down here? :]
+Well, if you're down here anyway, you might as well get a tip.
+Smoking is an extremely frequent pasttime of the marines, and its not just for cools. If you have a patient who is smoking (first of all, smoking in the medbay is actually illegal!) you can use a syringe and pull not just blood from them but actual nicotine as well! Put it in a beaker, jug or other container and slap it into the Chem Master to filter out the blood from the nitocine. Then you can scare all the other nurses and doctors with it!

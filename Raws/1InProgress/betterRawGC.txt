@@ -1,0 +1,13 @@
+three jugs
+66u, 99u, 264u transfer rate
+
+start with the 99u jug, fill with dylo or inap. Do one increment of one for each tank then spill excess, then do the same for the other
+this makes exactly 198u trico
+
+now grab 264u jug and fill with bic, one increment into each tank, spill excess
+now 66u jug, fill with carbon, one increment each, then spill excess and fill with water, one increment each, spill excess
+
+now grab 264u jug and fill with kelo, one increment into each tank, spill excess
+now 66u, fill with phos, one increment into each tank, spill excess, fill with oxy, one increment into each tank, spill excess
+
+now put 10u of dex+ into each tank(dex+ is equal parts dex, iron and carbon)

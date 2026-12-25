@@ -1,0 +1,129 @@
+
+[color=Purple][head=1]Pro's Guide to Chemistry[/head][/color]
+[bolditalic]authored by Zachary Randolf, Purple Edition[/bolditalic]
+[color=Purple]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
+                                 [head=2]- Introduction -[/head]
+[italic]This guide is designed purely as a cheat sheet for recipes and ingredients/healing statistics in the chem lab, and does not teach anything about how or when to treat patients. To learn medicine applications and chemistry, please see the Chemistry Cheat Sheet 2-pager.[/italic]
+
+[color=Purple]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
+                                         [head=2]- Tanks -[/head]
+[color=#9A0101][bold]Meralyne:[/bold][/color] Brute Damage, 15u OD
+- 300 each: Bicaridine, Carbon, Water
+- Heals 37.5 Brute/5u
+
+[color=#CB6D09][bold]Dermaline:[/bold][/color] Burn Damage, 15u OD
+- 300 each: Kelotane, Phosphorus, Oxygen
+- Heals 37.5 Burn/5u
+
+[color=Purple]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
+                                           [head=2]- Pills -[/head]
+[italic]All pill work is recommended to be done inside a janitorial bucket as 500u, the capacity, fits 480u to make 2 bottles of 16pills x 15u = 240u. The ChemMaster 3000 also holds a maximum buffer of 500u[/italic]
+
+[color=#9A0101][bold]MB:[/bold][/color] Brute Damage, 2 OD
+- Mix 80 Carbon, 80 Water, fill to 480u with Bicaridine (320)
+- Red bottle
+- Label: MB [2 OD]
+- Contains 7.5u Bic 7.5u Mera per pill
+- Heals 94 Brute/pill
+
+[color=#CB6D09][bold]KD:[/bold][/color] Burn Damage, 2 OD
+- Mix 80 Phosphorus, 80 Oxygen, fill to 480u with Kelotane (320)
+- Yellow bottle
+- Label: KD [2 OD]
+- Contains 7.5 Kelo 7.5u Derm per pill
+- Heals 94 Burn/pill
+
+[color=#79980E][bold]ADB:[/bold][/color] Anti-OD, 3 OD
+- Mix 80 Phosphorus, 160 Bicaridine, fill to 480u with Dylovene (240)
+- Light Green bottle
+- Label: ADB [3 OD] - Anti-Toxin, don't use with Bicaridine
+- Contains 5 each: Arith, Dylo, Bic per pill
+
+[color=#5EB2AE][bold]Imid:[/bold][/color] Eye Trauma, 2 OD
+- [bold]You must add Dylovene first.[/bold] Otherwise, Carbon and Hydrogen mix independently to form Methane
+- Imid works at any dosage, so 15u can be wasteful. You can lower the dosage if you like
+- Mix 120 Dylovene, 120 Carbon, 120 Hydrogen
+- Cyan bottle
+- Label: Imidazoline - Eye Trauma, 1p
+- The above recipe makes 240u, repeat this twice to make 2 bottles (you'll have to move it to the buffer between batches of 240u)
+- Contains: 15 Imid per pill
+
+[color=#148E58][bold]Ethyl:[/bold][/color] Anti-Drunk, 2 OD
+- [bold]Please note that Ethyl may take minutes to fully take effect[/bold], potentially requiring multiple pills. It also helps convert Ethanol to Water in the bloodstream
+- Mix 160 Carbon, 160 Oxygen, fill to 480u with Dylovene (160)
+- Aquamarine bottle
+- Label: Ethyl - Anti-Drunk, 1p
+- Contains: 15 Ethyl per pill
+
+[color=#9D5DA4][bold]FN+:[/bold][/color] Regens Blood, 4 OD
+- Mix 235 Iron, 235 Nutriment, 10 Dex+
+- Light Purple bottle
+- Label: FN+ [4 OD]
+- Contains: 7.34 Iron, 7.34 Nutri, 0.31 Dex+ per pill
+
+[color=Purple]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
+                             [head=2]- Special Injectors -[/head]
+[italic]This is a developing field which hasn't caught on yet, the use of C-Series injectors (eg. 3x15u) allows any untrained staff access to multiple injections of advanced medicines that are usually only available as pills, such as MB and KD. This allows great benefit when people know what they're doing, but can be dangerous and [bold]risk overdoses. Proceed with caution.[/bold][/italic]
+
+Process:
+1. To make 4 C-S (3x15u) injectors filled with MB or KD, you will need to print 4 at the Medilathe upstairs.
+2. You will require an empty Reagent Tank, and an empty Reagent Pouch with no injector inside.
+3. Filling 4 injectors requires 45*4=180u of fluid, so for MB you need to add 120 Bicaridine to a tank
+4. Put your Canister inside the Chemical Dispenser and add 30 Carbon, 30 Water
+5. Eject your canister, and dispense the 120 Bic from the tank. This will mix inside your canister to make 90 Bic, 90 Mera.
+6. One by one, fill the C-S injectors with MB via your pouch, label the injectors MB [2 OD], and put them in the fridge
+
+The same process applies to KD injectors, and you can make smaller or larger batches. Happy chemistry pioneering!
+
+[color=Purple]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
+                             [head=2]- Transfer Amounts -[/head]
+[color=#C5601A][bold]General Cure[/bold][/color]
+- GC requires 198 Bic, Kelo, Mera, Derm, Tric, and 10 Dex+ per tank of 1000u
+- Skimming is when you take 10u from a tank with 200 of each 5 main component to delete that 10u and replace it with Dex+, this requires changing the tanks to dispensing then again to drawing
+- Some methods use no skimming by using math to mix =exactly 198u of each reagent in the tank
+
+For [bold]3 tank batches with skimming[/bold], use a High Capacity Beaker (300u) to 100u transfer amount to put 200 of anything into a reagent tank, as 
+
+For [bold]5 tank batches with no skimming[/bold], have two 500u beakers, one set to 66u, one set to 99u. Note: 66*3=198, 99*2=198, 66*5=330.
+Use +30 mode on the chemical dispenser to get exactly 30*11=330u to put 66u of something into each tank. This is how you mix Meralyne and Dermaline directly inside your tank
+
+For [bold]7 tank batches with no skimming[/bold], have the same beakers as specified in #2, but instead use +40 mode on the chemical dispenser as 66*7=462. Remember to splash/empty your beaker between mixed uses, as there will be residual chems left inside them (eg. extra Oxygen, Bicaridine) which can ruin the purity of your mixture
+
+[color=#9D5DA4][bold]FN+[/bold][/color]
+When making FN+ pills in sets of 2 bottles totalling 480u reagents, use a 235u transfer amount and dispense once from each tank to get exactly 235u Iron and Nutriment in your Janitorial Bucket
+
+Alternatively, when Iron comes from the chemical dispenser you can use +40*6=240u then subtract 5u to get 235 Iron, but you must do this with an empty beaker or you will accidentally delete Nutriment or Dex+
+
+[color=Purple]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color]
+                              [head=2]- Detailed Labels -[/head]
+[bold]Shift-start Chems[/bold]
+Meralyne (-37.5 Brute per 5u | 15u OD)
+Dermaline (-37.5 Burn per 5u | 15u OD)
+Dexalin Plus (-ALL Oxygen per 0.1u | 15u OD)
+Epinephrine (-20 Brute/Burn/Tox on dfb | 10.5u OD)
+Iron (6.7%/37.5cl Blood per 5u | 30u OD)
+Nutriment (2.2%/12.5cl Blood per 5u | No OD)
+
+GC™ (-15 brute/burn & -all oxygen per 5u | 75u OD)
+
+[bold]Pills[/bold]
+MB (-93.75 Brute per pill | 2 pill OD)
+KD (-93.75 Burn per pill | 2 pill OD)
+FN+ (13.4% Blood & -all oxy per pill | 4 pill OD)
+
+[bold]Basic Chems[/bold]
+Bicaridine (-25 Brute per 5u | 30u OD)
+Kelotane (-25 Burn per 5u | 30u OD)
+Dylovene (-50 Toxin per 5u | 30u OD)
+Dexalin (-50 Oxygen per 5u | 30u OD)
+Inaprovaline (Stuns at 60u | 60u OD)
+
+[bold]Advanced Chems[/bold]
+Imidazoline (Eye Trauma | 30u OD)
+
+[bold]Mixes[/bold]
+MeraBic (-31.25 Brute per 5u | 30u OD)
+KeloDerm (-31.25 Burn per 5u | 30u OD)
+TriMeraBic (-25 Brute per 5u | 45u OD)
+TriKeloDerm (-25 Burn per 5u | 45u OD)
+Aricordravene (-43.5 Tox per 5u | 57u OD) 

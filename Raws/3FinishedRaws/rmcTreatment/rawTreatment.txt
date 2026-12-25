@@ -1,0 +1,241 @@
+[color=Blue][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Blue][head=1][bold]Altair Jenkins' Treatment Fundamentals Guide! [/bold][/head][/color]
+And special thanks to Aaapio Flintlock for their wonderful patience, expertise and tutoring!
+
+Treatment is a vast and nuanced subject, with there often being multiple ways to treat a specific patient in a specific circumstance.
+
+As such, this document is technically the Part 1 of 2, and will explain the fundamentals of treatment before common practice and tricks are developed more in the second part.
+
+Additionally, this document is not meant to be used as a sole teacher for new nurses, but rather a supplemental. If you're a new nurse and would like examples/hands on experience that better demonstrates what is described in this document, ask a doctor for assistance or see the Nurses Guide To Treatment (Completion Pending).
+
+[color=Cyan][italic]OOC Note: Out Of Character Notes (or OOC Notes) like this will appear throughout this guide. These notes are not visible to you as a *character* but rather speak directly to you as a *player*, and discuss things that would be inconcise or obtuse to explain in an in-character way.[/italic][/color]
+
+OOC Note: Throughout this document you may see the world "tap" or "touch", this is a handy explanation that makes sense both IC where it means physically touching someone/something, and OOC where it means clicking on something/someone. Keep this in mind.
+
+
+[color=Green][head=2][bold]Document Layout[/bold][/head][/color]
+
+Section 1 - Diagnosis: Explains how to acquire and understand information relating to the health of a patient.
+
+Section 2 - Topicals: Explains the acquisition, characteristics, use case and effect of the various topicals at your disposal.
+
+Section 3 - Chemicals: Explains the various mainstream/common practice chemicals and their effects.
+
+
+
+
+Section 1 - Diagnosis:
+
+Included within your essential medical equipment you got from your prep area is a Health Analyzer, often called a scanner. This tool is of utmost importance to any medical personnel.
+
+Upon touching a patient, live or dead, the scanner will display a full suite of vital information including their name, health, damage, blood level and any chemicals present.
+
+Additional information such as a Holocard, body temperature, pulse and medical advice/recommendations is present, though these are of little to no importance.
+
+Although the scanner's recommendations are not invalid, by the end of this document you should be able to completely ignore that part of the scanner. All the rest is functionally useless but will be explained nonetheless at the end of this section.
+
+Try it now by tapping it on yourself, and you'll notice three major fields:
+
+
+[head=3]General Health:[/head]
+Shown at the top as a long green bar with a numerical percentage, this details the state of the patient as a whole.
+
+100% to 0% is conscious, 0% to -150% is crit and -150% and below is dead.
+
+Good for a quick glance, but in practicality is just a way of determining how much treatment a dead patient needs; Simply using a medvisor is enough for evaluating crit or live patients.
+
+
+[head=3]Damage Type:[/head]
+Four indicators below the General Health indicator labeled Brute, Burn, Poison and Oxygen, in that order, alongside a number beside each that details the specific damage of the patient and its intensity.
+
+You will also see a 5th indicator just below it labeled Blood Level. DO NOT FORGET ABOUT THIS INDICATOR!!
+
+Blood level is incredibly easy to miss, but still an important metric to keep track of as it can cause its own set of issues if left untreated.
+
+These indicators are your bread and butter, and will be your primary method of diagnosing what ails a patient and what tools are best for treatment.
+
+Damage indicators with {curly brackets} around them mean that damage type can be treated with Advanced topicals (Brute and Burn Kits).
+
+A fifth, hidden damage type shown as Clone damage also exists, but if you see that in a patient then call the CMO (or a doctor if one is not present) and MP to assist you immediately.
+Although not guaranteed, chances are high that patient has eaten an organ of a sentient being which is a Crime Against Interstellar Life. This is incredibly rare however, and is not something to be concerned about, only aware of.
+
+
+[head=3]Chemical Contents:[/head]
+In the middle of the scanner's screen is the Chemical Contents section, detailing all chemicals and their dosages present in the patient.
+
+This is incredibly vital for avoiding an Overdose (OD), and can be helpful in determining whether a patient needs additional chems to be completely healed.
+
+OOC Note: be aware that [bold]Scanners only update while in your active hand.[/bold] Always keep this in mind.
+
+Holocards: A very minor feature of the scanner allowing you to manually mark a patient as one of various states, including Permenantly Dead, in Critical Conditon, and Infected.
+All this information is often easily and readily available through means such as: Observing the patient. Using your eyes. Employing native ocular func- you get the idea hehe.
+
+
+
+Section 2 - Topicals:
+
+Topicals are physical, non-chemical treatment aids that can treat limited amounts of damage without any risk of OD.
+
+Topicals of any kind (with the exception of Defibs) can only treat their damage type by a limited amount, with the criteria for this amount being different for each topical class.
+
+This section covers Basic, Advanced and Special Topicals as well as Defibrillators and Blood Bags.
+
+
+Basic Topicals:
+
+Synopsis: Basic topicals are simple medical items meant for use by non-medical personnel.
+
+Examples: Basic topicals include bandages which treats brute damage and stops bleeding, and ointment which treats burn damage.
+
+Description: Basics may not be as efficient, effective or speedy as more advanced topicals, but their ease of use allows them to keep any marine in the fight long enough to seek more thorough treatment from HMs or trained personnel.
+
+Use By Medical Personnel: As a medically-trained personnel, you should never be using basics over other tools at your disposal. Instead, they should be provided to and used by marines and other non-medical personnel to stem bleeding and patch themselves up.
+
+Use By Non-Medical Personnel: Basics can not only lighten the load on HMs by decreasing their workload, but can ensure non-serious injuries can be handled without needing to seek assistance from an HM.
+Stemming any bleeding can also ensure a minor injury does not evolve into a dangerous one.
+
+
+Advanced Topicals:
+
+Synopsis: Advanced topicals are semi-complicated medical equipment intended for medical personnel to treat large amounts of damage near-instantly.
+
+Examples: Advanced topicals include Brute and Burn Kits, the former treating brute damage and stemming any bleeding whilst the latter treats burn damage.
+
+Description: Advanced topicals treat a hefty amount of damage at once but are limited in both amount and use. They are powerful, valuable and both finite yet abundant.
+
+Advanced topicals treat a flat amount of damage, but can only be used once per patient until the patient receives damage again.
+
+The {Curly brackets} surrounding a damage type on the scanner screen indicates whether the respective advanced topical for that damage type is usable.
+
+Use By Medical Personnel: Advanced topicals are not by any means strict in their use cases, but they're characteristics must be understood to avoid unnecessary waste/misuse.
+
+They shine most in high stress, high casualty scenarios where multiple patients need simultaneous treatment thanks to their efficient (speedy) and effective (potent) treatment capabilities.
+
+However they also thrive when treating heavily damages patients, primarily those that are deceased.
+
+Advanced topicals can greatly assist revival efforts by decreasing how much damage must be treated by defibs and consequently how many defib charges are consumed. Kits are smaller and more plentiful than defibs, after all.
+
+Use By Non-Medical Personnel: Although the process is considerably slower, Advanced topicals can be used by untrained personnel.
+This is typically inadvisable due to the topicals physical size, treatment speed and often (but not always) outright redundancy thanks to proximity to an HM.
+
+
+Special Topicals:
+
+Synopsis: Special topicals are complex, inexhaustible surgical equipment intended for consistent, frequent treatment when time is not an immediate concern.
+
+Examples: Special topicals include the Surgical Line for treating brute damage and bleeding, and Synth Graft for treating burn damage.
+
+Description: Special topicals provide HMs with a reliable tool that never needs replenishment. Although not as speedy or potent in their treatment as Advanced topicals, they ensure HMs are never devoid of treatment options.
+
+Special topicals can treat up to half the damage of that topicals damage type.
+
+Use By Medical Personnel: Special topicals should be used when neither patient nor care provider is at immediate risk of further damage or harm.
+Special topicals can continue being used even when Advanced topicals have been used to their fullest extent, though they cannot treat a patient indefinitely either.
+
+If Advanced topicals are your panic button, Special topicals are your reliable workhorse.
+
+Use by Non-Medical Personnel: None. Special topicals are too complex for any untrained personnel to make use of.
+
+
+Defibrillators:
+
+Synopsis: Defibrillators are the only way to revive the deceased, and will treat all damage types (excluding blood level) by a certain amount when used. They are not limited by use, only amount/charge.
+
+Description: Defibrillators are a finite yet powerful tool that can be used indefinitely on deceased individuals to bring them closer to life until eventual resuscitation.
+
+Because chemicals cannot process within/treat the dead and topicals have a limited number of uses per patient, UNMC standard-issue defibrillators are capable of treating [bold]all damage[/bold] save blood level while the patient is deceased after all other means of treatment (topicals) have been exhausted.
+
+In the context of the damage shown on a scanner, dead patients will have their brute, burn, poison and genetic damage each reduced by 12 points per defib attempt and any oxygen damage completely treated (technically reduced by 400 points, but that is almost always more than enough).
+
+If a patient is defibrillated with any amount of a chemical known as Epinepherine present in their body, a small amount of epi will be used/removed and the defib will now reduce brute, burn, poison and genetic damage each by 32 points.
+
+Much like Special topicals, only trained medical personnel can use defibrillators. However, anyone can perform CPR on a deceased patient to stave off braindeath.
+
+
+Blood Bags:
+Although an incredibly redundant and minor topical, I would be remiss not to mention it.
+
+Blood bags are a slow, inefficient way of raising the blood level of a patient. Only trained personnel can hook an IV line up to a patient, at which point they and the patient must remain still or the doctor attach the bag to an IV stand lest the line be ripped out.
+
+Marginally useful in a pinch and when critically low on supplies, but is entirely outclassed by FNI+ pills which more often than not completely treat a patients blood-related injuries, including blood level.
+
+
+Section 3 - Chemicals:
+
+This section will detail information vital to safe, effective use of mainstream chemical mixes.
+
+Because of the sheer amount of complexity, diversity, room for innovation and creativity there is with chemicals (not to mention how long this document already is), this section will be relatively concise.
+
+Even so, this section will be split into three subsections: Reagents, Mixes and Administering.
+
+The recipes for production, effects and more information is available in the guidebook provided to everyone upon enlistment.
+(OOC Note: Press 0 on your numpad or click the question mark icon/button in the top left of your screen to access the guidebook)
+
+
+Subsection 1 - Reagents:
+This section briefly describes the common individual reagents used in other Mixes.
+
+Here, we will split Reagents into three categories: Basic (High OD but average healing), Advanced (Low OD but better healing) and Utility (Less common but still serves a function).
+
+Bicaridine (Bic) and Kelotane (Kelo) - Basic Brute and Burn healing, respectively - 30u OD, moderate healing.
+
+Tricorazine (Trico) - Basic Omni-healing (Brute, Burn, Poison, Oxygen) - 30u OD, low healing but treats multiple damage types at once.
+
+Meralyne (Mera) and Dermaline (Derma) - Advanced Brute and Burn, respectively - 15u OD, high healing.
+
+Epinepherine (Epi) - Utility Defibrillation Enhancement - Increases healing of defibrillators - 10.5u OD
+
+Dexalin (Dex) - Basic Utility Oxygen healing - 30u OD
+
+Dexalin+ (Dex+) - Advanced Utility Oxygen healing - 15u OD
+
+Dylovene (Dylo) - Utility Poison healing - 30u OD
+
+Imidazoline (Imi) - Utility Eye Damage healing - 30u OD
+
+Inaprovaline (Inap) - Utility Crit Stabilization (Prevents Oxygen damage in crit) - 60u OD
+
+Iron (F)  - Utility Blood Level healing - 30u OD
+
+Nutriment (N or Nutri) - Utility Blood Level and minor Brute healing - 60u OD
+
+Subsection 2 - Mixes:
+
+There are four common mixes that you can count on being produced by medbay, as detailed below:
+
+MeraBic (MB) - Brute Mix - The standard for treating brute damage, comprised of equal parts Bicaridine and Meralyne.
+
+KeloDerma (KD) - Burn Mix - The standard for treating burn damage, comprised of equal parts Kelotane and Dermaline.
+
+FNI+ - Combination Mix - The standard pill mix for treating Blood level, Oxygen and Eye Damage, typically comprised of 7.5u Ferite (Iron), 7.5u Nutriment, 0.5u Imi and 0.5u Dex+.
+
+General Cure (GC) - Omni Mix - The standard for treating all but poison, blood level and eye damage. A direct upgrade to trico, but must be manually manufactured and is most commonly in Pcan or liquid form.
+
+
+Subsection 3 - Administering:
+
+There are numerous methods of administering chemicals available to those of the UNMC Almayer, both the trained and the untrained.
+
+The more common methods are listed below, alongside relevant details. Methods can be assumed usable by both medical and non-medical personnel unless stated otherwise.
+
+Pills - The most basic and straight forward method, feeding pills by hand to patients. Takes a small bit of time, and the dosage cannot be controlled past how many pills are administered.
+
+Very large in terms of storage considering its size and total dosage within.
+
+Cannot be used by non-medical personnel thanks to the smart lock on pill containers. However a bottle can be broken using a knife or screwdriver. This releases three pills, but breaks the bottle.
+
+Autoinjectors - Instant injection of a certain amount of its contents, very small storage and can only be refilled with a smart canister containing the autoinjectors original contents.
+
+Pressurized Canister (Pcan) Pouch and accompanying injector - Holds 480u of mix in the canister, plus whatever is in the injector.
+
+Instant injection, high capacity, low dosage control. Pcan injector is refilled upon being reinserted into the Pcan pouch.
+
+By default Pcans come with a med injector only trained personnel can use, but research can produce EZ Injectors with lower capacity but no training required to use.
+
+Hypopen - Instant injection, high dosage control but okayish capacity of 30u.
+
+Can be refilled with liquid containers (beakers, smart cans, etc) or by spiking pills if there is any amount of any liquid present in the vial. Inefficient storage but accessible refills and quick deployment.
+
+Unable to be used by untrained personnel, excluding Squad Leads.
+
+Beakers and Bottles - Slow, imprecise and utterly outclassed methods. However, they are plentiful, simple to use and refill, nonspecific in what they can store and often serve as the "good enough" option when better is unavailable or isn't preferred.

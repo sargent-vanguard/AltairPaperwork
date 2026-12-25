@@ -1,0 +1,18 @@
+Napalm (Tank) ~
+250u Water (GOES IN FIRST OR BOOM)
+250u Phoron
+250u Aluminum
+250u Sulphiric Acid
+
+Sticky Napalm (Tank) ~
+500u Napalm
+500u Welding Fuel
+
+CLF3 (High Comb) (Tank) ~
+All components must be inserted independently.
+240u water (GOES IN FIRST OR BOOM)
+80u Chlorine
+240u Flourine
+
+
++ Mix Half and Half with Napalm (500u Napalm + 500u CLF3 = High Comb)

@@ -1,0 +1,194 @@
+[color=Blue][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Blue][head=1][bold]Altair Jenkins' Bulk Pills Recipe Book! [/bold][/head][/color]
+[color=Purple][head=3][italic]And also a guide to Presets! (At the bottom) [/italic][/head][/color]
+
+[bold]MAJOR Tip:[/bold] It is REALLY helpful to know that you can refill chemical bottles like bicardine and kelotane bottles by putting them into the Chem Plus Dispenser. This means you can avoid needing a BUNCH of bottles when you could instead use just one!
+[color=Cyan]Out Of Character Note: You refill bottles by tapping on the Chem Plus Dispenser with the bottle in your active hand.[/color]
+
+[color=Red][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Red][head=2][bold]MeraBic (MB)[/bold][/head][/color]
+
+[bold]1.[/bold] Grab a jug and a bicardine bottle from the Chem Plus Vendor
+
+[bold]2.[/bold] Put the jug in the chem dispenser and dispense 80u Carbon and 80u Water (Set the dispenser to 40u and press both twice)
+
+[bold]3.[/bold] Fill the rest of the jug with bicardine using your bottle to get your total MeraBic Mix
+
+[bold]4.[/bold] Put the jug into the Chem Master, send all chemicals to the buffer and set the buffer destination To Disposals (instead of To Beaker)
+
+[bold]5.[/bold] Transfer 20u Bic from the amount in the buffer to disposals, leaving 240u Bic and 240u Mera
+
+[bold]6.[/bold] Ensure your Chem Master has pill bottles in it. If not, grab a pill box and put it into the Chem Master to dump all the pills in.
+
+Now, you have two options:
+1. If you just need to make a small number of pills quickly, use this method:
+Select two pill bottles, select your MB preset (see further down if you haven't already done that) and make 16 pills with the Chem Master. This method is faster than the second, but produces less and is less efficient in the long run.
+2. If you're making a large amount of pills, use this method:
+Select all the pill bottles, select your MB preset (see further down if you haven't already done that) and make 4 pills. Now rinse and repeat steps 1 through 5 and then creating 4 pills every time until each pill bottle has 16 pills. This method produces a large quantity of pills more efficiently than method 1, but it takes longer to actually get the pills out into the fridge.
+
+The dosage of each pill should be 7.5 Bicardine and 7.5 Meralyne
+
+
+[color=Orange][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Orange][head=2][bold]KeloDerma (KD)[/bold][/head][/color]
+
+[bold]1.[/bold] Grab a jug and a kelotane bottle from the Chem Plus Vendor
+
+[bold]2.[/bold] Put the jug in the chem dispenser and dispense 80u Oxygen and 80u Phosphorus (Set the dispenser to 40u and press both twice)
+
+[bold]3.[/bold] Fill the rest of the jug with kelotane using your bottle to get your total KeloDerma Mix
+
+[bold]4.[/bold] Put the jug into the Chem Master, send all chemicals to the buffer and set the buffer destination To Disposals (instead of To Beaker)
+
+[bold]5.[/bold] Transfer 20u Kelo from the amount in the buffer to disposals, leaving 240u Kelo and 240u Derma
+
+[bold]6.[/bold] Ensure your Chem Master has pill bottles in it. If not, grab a pill box and put it into the Chem Master to dump all the pills in.
+
+Now, you have two options:
+1. If you just need to make a small number of pills quickly, use this method:
+Select two pill bottles, select your KD preset (see further down if you haven't already done that) and make 16 pills with the Chem Master. This method is faster than the second, but produces less and is less efficient in the long run.
+2. If you're making a large amount of pills, use this method:
+Select all the pill bottles, select your KD preset (see further down if you haven't already done that) and make 4 pills. Now rinse and repeat steps 1 through 5 and then creating 4 pills every time until each pill bottle has 16 pills. This method produces a large quantity of pills more efficiently than method 1, but it takes longer to actually get the pills out into the fridge.
+
+The dosage of each pill should be 7.5 Kelotane and 7.5 Dermaline
+
+
+[color=#7c5f69][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=#7c5f69][head=2]FNI+ Pill Bottles[/head][/color]
+[bold]Preparation[/bold]
+
+[bold]1.[/bold] Grab a reagent jug and set its transfer rate to 16u, then get a bottle of Dylovene and a bottle of Dexalin.
+
+[bold]2.[/bold] Dispense 40u Dexalin and 60u Dylovene into the jug
+
+[bold]3.[/bold] Put the jug into the Chem Dispenser and dispense: 40u iron, 60u hydrogen and 100u carbon in order to make 120u Dex+ and 120u Imi+. This jug is now the Imi+ jug, and steps 1 through 3 can be repeated once more to create an Imi+ jug with 480u.
+
+[bold]4.[/bold] OPTIONAL: Ask research/upstairs chemistry for an iron tank.
+This isn't required, but if another doctor is also making pills then it can help alleviate the demand for energy. 
+
+[bold]Procedure to make 2:[/bold]
+[bold]1.[/bold] Add 240u nutriment, 240u iron, 8u dexalin plus, and 8u imidazoline (1 increment of 16u from the Imi+ jug) into an empty reagent jug.
+
+[bold]2.[/bold] Put the jug inside the ChemMaster and click "All reagents" to transfer the contents into the buffer.
+
+1. If you just need to make a small number of pills quickly, use this method:
+Select two pill bottles, select your FNI+ preset (see further down if you haven't already done that) and make 16 pills with the Chem Master. This method is faster than the second, but produces less and is less efficient in the long run.
+2. If you're making a large amount of pills, use this method:
+Select all the pill bottles, select your FNI+ preset (see further down if you haven't already done that) and make 4 pills. Now rinse and repeat steps 1 and 2 and then creating 4 pills every time until each pill bottle has 16 pills. This method produces a large quantity of pills more efficiently than method 1, but it takes longer to actually get the pills out into the fridge.
+
+Dosage on each pill should be 7.5u nutriment, 7.5u iron, 0.25u Dexalin+, 0.25u Imidozaline.
+
+
+
+
+[color=Brown][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Brown][head=2][bold]Ethylredoxrazine (Eth)[/bold][/head][/color]
+
+[bold]1.[/bold] Grab a jug and a Dylovene bottle from the Chem Plus Vendor
+
+[bold]2.[/bold] Set the Dylo bottle's transfer rate to 40u and put 4 increments into the jug
+
+[bold]3.[/bold] Now put 160u of Oxygen and 160u of Carbon into the jug from the chem dispenser to make 480u of Ethyl
+
+[bold]4.[/bold] Put the jug into the chem master, select three pill bottles and then select your Ethyl preset
+
+[bold]5.[/bold] Make 16 pills per bottle, and now you've got Ethyl!
+
+The dosage of each pill should be 10u Ethylredoxrazine.
+
+Make sure to let the MPs know, they might like you!
+
+
+
+
+[color=Blue][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Blue][head=1][bold]Altair Jenkins' Guide To Presets! [/bold][/head][/color]
+[bolditalic]:D [/bolditalic]
+
+[color=Purple][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/bold][/color]
+[color=Purple][head=3][italic]Explanation
+[/italic][/head][/color]
+Presets allow you to quickly label and set the appropriate colors of pill bottles. The label should communicate what the chemical is and what its OverDose (OD) is.
+
+For basic chemicals like Bicaridine and Kelotane, the OD is typically 30u. However for advanced chemicals like Meralyne and Derma, their OD is commonly 15u.
+When making pill bottles, you mix basic and advanced chems and in turn their OD levels, meaning in reality your OD for pill bottles will usually be 15u.
+
+You should have, at the minumum, two presets made: MB and KD.
+MB should have its pill bottle and its pill be Red.
+KD should have its pill bottle and its pill be Yellow.
+Each should have a label of either MB or KD, and what its OD is in terms of pills ("2 pill OD" or "2 OD", so long as the OD is communicated the exact wording is up to you).
+
+[color=Red][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Red][head=1][bold]MeraBic Preset [/bold][/head][/color]
+
+1. Open the ChemMaster 3000 and click Presets on the top right corner
+
+2. Click "Create New Presets" at the bottom of the Presets window
+
+3. Type in MeraBic for the Preset Name
+
+4. Set the pill bottle color to Red by clicking on the pill bottle icon
+
+5. Type in "MB | Brute | 2 pill OD" for the Pill Bottle Label
+
+6. (Optional) Set the pill color to Red
+
+7. Click "Save" at the bottom to save the preset
+
+Now, whenever your making MB, check off the box next to the bottles your filling, press Presets in the top right and click your MB Preset.
+
+
+[color=Orange][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Orange][head=1][bold]KeloDerma Preset [/bold][/head][/color]
+
+1. Open the ChemMaster 3000 and click Presets on the top right corner
+
+2. Click "Create New Presets" at the bottom of the Presets window
+
+3. Type in KeloDerma for the Preset Name
+
+4. Set the pill bottle color to Yellow by clicking on the pill bottle icon
+
+5. Type in "KD | Burn | 2 pill OD" for the Pill Bottle Label
+
+6. (Optional) Set the pill color to Yellow
+
+7. Click "Save" at the bottom to save the preset
+
+Now, whenever your making KD, check off the box next to the bottles your filling, press Presets in the top right and click your MB Preset.
+
+
+[color=Brown][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Brown][head=1][bold]Ethylredoxrazine Preset [/bold][/head][/color]
+
+1. Open the ChemMaster 3000 and click Presets on the top right corner
+
+2. Click "Create New Presets" at the bottom of the Presets window
+
+3. Type in Ethyl for the Preset Name
+
+4. Set the pill bottle color to Brown by clicking on the pill bottle icon
+
+5. Type in "Ethyl | Removes Drunkness/Alcohol | 3 pill OD" for the Pill Bottle Label
+
+6. (Optional) Set the pill color to Brown
+
+7. Click "Save" at the bottom to save the preset
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[color=Yellow][italic]hi again :D [/italic][/color]
+Fun fact: sugar, phosphorus and potassium when mixed in equal amounts produce a smoke cloud. Chemicals present in the mix before the reaction occurs also permeate the smoke cloud, do with this what you will.

@@ -1,0 +1,140 @@
+[color=Blue][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/bold][/color] 
+[color=Blue][head=1][bold]Altair Jenkins' Bulk General Cure Recipe Book![/bold][/head][/color]
+
+Note: A Raw/Simplified version of these steps are available at the bottom of this guide. If you just need a refresher or don't need a full explanation for each step, check there!
+
+[color=Green][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/bold][/color] 
+[head=2][bold][color=Green]Materials/Ingredients:[/color][/bold][/head]
+- One (1) Reagent Jug of five hundred (500) units of storage/volume - Set the transfer rate to one hundred and thirty two units (132u)
+
+- One (1) Reagent Jug of five hundred (500) units of storage/volume - Set the transfer rate to one hundred and ninty eight units (198u)
+
+- One (1) Reagent Jug of five hundred (500) units of storage/volume - Set the transfer rate to two hundred and sixty four units (264u)
+
+- One (1) Bicaridine Bottle from the WeYa Chem Plus
+
+- One (1) Kelotane Bottle from the WeYa Chem Plus
+
+- One (1) Ianproavline Bottle from the WeYa Chem Plus
+
+- One (1) Dexaline Bottle from the WeYa Chem Plus
+
+- One (1) Dylovene Bottle from the WeYa Chem Plus
+
+- Ready access to a Chemical Dispenser
+
+- As many tanks as you want to fill
+
+Tip: Remember that you can refill chem bottles by putting the bottle back into the We-Ya(TM) Chem Plus Dispenser(TM)!
+This means you don't need multiple of the same chem bottle, you can just keep refilling it!
+[color=Cyan][italic]Out Of Character Note: Have the chem bottle in your active hand and click the vendor to refill it[/italic][/color]
+
+[bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/bold]
+[head=1][bold]Steps[/bold][/head]
+
+
+[color=Brown][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[head=2][bold]Making the Trico Portion[/bold][/head]
+[bold]1.[/bold] Grab the 198u jug and fill it with two bottles worth of inaprovaline and two bottles worth of dylovene per tank.
+
+Note: You can only do two tanks per jug/before you have to refill the jug again. Keep this in mind when doing multiple tanks!
+
+[bold]2.[/bold] Put one increment into each tank.
+
+
+This makes 198 Tricordrazine!
+
+
+[color=Red][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Red][head=2][italic]Making The MeraBic Portion[/italic][/head][/color][/italic]
+
+[bold]1.1[/bold] Grab the 264u jug and fill it with bicaridine.
+
+[color=Cyan][italic]Out Of Character Note: Pressing C will transfer chems from your active hand to your inactive hand. You can take advantage of this by having your bic bottle in your active hand, your jug in your inactive hand and spam pressing left click to refill from the dispenser and C to put it into the jug.[/italic][/color]
+
+[bold]1.2[/bold] Put one increment into each tank and spill the excess of the jug.
+
+[bold]2.1[/bold] Grab the 132u jug and fill it with equal parts carbon and water. Add 80u of both for each tank you want to fill. Two tanks = 120u carbon and 120u water = 240u total.
+
+[bold]2.2[/bold] Put one increment into each tank.
+
+Note: If you are doing more than three tanks at once, you will have to refill the jug with carbon and water after the third tank, else there won't be enough in the jug for the fourth tank.
+
+This makes 198 Bicaridine and 198 Meralyne!
+
+
+
+[color=Orange][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Orange][head=2][bold]Making the KeloDerma Portion[/bold][/head][/color]
+
+[bold]1.1[/bold] Grab the 264u jug and fill it with kelotane.
+
+[bold]1.2[/bold] Put one increment into each tank and spill the excess of the jug.
+
+[bold]2.1[/bold] Grab the 132u jug and fill it with equal parts oxygen and phosphorus. Add 80u of both for each tank you want to fill. Two tanks = 120u oxygen and 120u phosphorus = 240u total.
+
+[bold]2.2[/bold] Put one increment into each tank.
+
+
+This makes 198 Kelotane and 198 Dermaline!
+
+
+
+[color=Blue][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Blue][head=2][bold]Making the Dex+ Portion[/bold][/head][/color]
+
+[bold]1.[/bold] Grab a large beaker and put 40u of Dexaline into it.
+
+[bold]2.[/bold] Now put it into the Chem Dispenser and put 40u iron and 40u carbon, this makes 120u DexPlus.
+
+[bold]3.[/bold] After all the other portions are finished, there should only be 10u of space in the tank. Fill this with 10u of Dex+ in order to finish off the tank.
+
+Congratulations, you have made a full tank of GC!
+And remember to set the tanks to Dispensing!
+
+Note for making only one tank at a time:
+If you want to be even more efficient, you can put 264u Bic and 264u Kelo into a tank, then put 80u carbon, 80u water, 80u oxygen and 80u phosphorus into the 264u jug and put one increment into the single tank in order to make Derma and Mera at the same time
+
+
+
+[color=Blue][bold]▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀[/color][/bold]
+[color=Blue][head=1][bold]Altair Jenkins' Simplified Bulk General Cure Recipe Book! [/bold][/head][/color]
+Three jugs:
+132u, 198u, 264u transfer rate
+
+start with the 198u jug, two bottles of dylo and two bottles of inap per tank, max two tanks per full jug, put one increment into each jug for exactly 198u trico and spill the excess
+
+now grab 264u jug and fill with bic, one increment into each tank, spill excess
+now 132u jug, 80u carbon and 80u water per tank, max three tanks per full jug, put one increment into each jug for 198u bic 198u mera, spill excess
+
+now grab 264u jug and fill with kelo, one increment into each tank, spill excess
+now 132u jug, 80u oxygen and 80u phosphorus per tank, max three tanks per full jug, put one increment into each jug for 198u kelo 198u derma
+
+now put 10u of dex+ into each tank(dex+ is equal parts dex, iron and carbon)
+
+
+
+If your only making one tank at a time, you can put 80u of oxygen, phosphorus, carbon and water into the 264u jug and put one increment into the jug, then do everything else like regular.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+hi :D
+Fun fact: you can draw the nicotine right from a smokers blood using a syringe. Do with this what you will.
